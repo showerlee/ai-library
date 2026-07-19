@@ -18,7 +18,3 @@ This repository contains design documents and diagrams describing Agent + Skill 
 - Convert key Mermaid diagrams to live renders (if your viewer supports Mermaid).
 - Add example `Skill` prompt templates and CI-safe shell script templates to the `examples/` folder.
 - Add a short CONTRIBUTING.md describing how to propose changes to architecture and diagrams.
-
-If you want, I can:
-- generate an English/Chinese bilingual summary, or
-- add an `examples/` folder with runnable templates and tests.
