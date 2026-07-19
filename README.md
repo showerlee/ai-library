@@ -18,3 +18,12 @@ This repository contains design documents and diagrams describing Agent + Skill 
 - Convert key Mermaid diagrams to live renders (if your viewer supports Mermaid).
 - Add example `Skill` prompt templates and CI-safe shell script templates to the `examples/` folder.
 - Add a short CONTRIBUTING.md describing how to propose changes to architecture and diagrams.
+
+## Added resources
+- `CONTRIBUTING.md`: contribution workflow and diagram update rules.
+- `SAFETY.md`: execution checklist and pre-deployment safety steps.
+- `examples/skill-prompt-template.md`: example prompt template for safe command generation.
+- `examples/safe-shell-template.sh`: safe shell script template with `--dry-run` mode.
+- `CHANGELOG.md` and `LICENSE` added.
+
+Refer to `CONTRIBUTING.md` for the preferred PR workflow and diagram update guidance.
