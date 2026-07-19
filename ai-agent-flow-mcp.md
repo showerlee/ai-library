@@ -1,20 +1,21 @@
 # MCP Agent 运行流程解析
 
+
+## 纵向流程图
+![mcp-flow1](./docs/mcp-flow1.png)
+
 ## 流程核心阶段拆解
 
-### 1：初始化（Agent 启动时一次性执行）
+### 阶段 1：初始化（Agent 启动时一次性执行）
 - AI Agent 核心引擎（LLM）和宿主内MCP Client建立初始化连接
 - MCP Client 向本地 / 远程MCP Server拉取、同步全部工具（Tools）、资源（Resources）元数据，完成能力发现
-## 阶段 2：单次任务完整执行链路
+### 阶段 2：单次任务完整执行链路
 1. 任务触发：用户输入指令发起任务
 2. 意图解析：LLM 分析需求，判断需要调用外部 MCP 能力，生成带 Tool/Resource 参数的结构化调用请求
 3. 协议调用：请求通过 JSON-RPC 标准协议下发至 MCP Server
 4. 安全执行：MCP Server 在受控隔离环境执行底层 API、文件读写、数据库查询等操作
 5. 结果回传：Server 把处理结果封装为标准格式，返回结构化数据给 Agent
 6. 最终输出：LLM 结合自有知识与工具返回数据整合推理，向用户输出最终答案
-
-## 纵向流程图
-![mcp-flow1](./docs/mcp-flow1.png)
 
 ## 配套关键要点说明
 
