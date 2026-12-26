@@ -1,6 +1,8 @@
 # MCP 与 Agent 关系复盘：从 m×n 到 m+n 的心路历程
 
-本文是对一次讨论的复盘，目标不是复述 MCP 规范，而是把“技术上的 m+n”与“组织上的真实复杂度”区分清楚，并沉淀对 MCP 与 Agent 关系的理解。
+本文是对一次讨论的复盘，目标不是复述 MCP 规范，而是把“技术上的 m+n”与“组织上的真实复杂度”区分清楚，并沉淀对 MCP 与 Agent 关系的理解。
+
+> 配套学习地图（Draw.io）：[`docs/mcp-learning-stages.drawio`](./docs/mcp-learning-stages.drawio)，用 draw.io 或 VS Code Draw.io 插件打开，一图总览阶段 1–12 的核心结论。
 
 ## 0. 一句话结论
 
