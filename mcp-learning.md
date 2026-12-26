@@ -60,7 +60,7 @@ MCP：m+n 标准化集成
 - OpenCode
 - Claude Code
 - Copilot
-- 千问
+- deepseek
 - 其他 Agent
 
 并且每个客户端都要直连每个项目的 MCP Server，那么下面这些仍然是交叉矩阵：
@@ -130,7 +130,7 @@ v2 的关键点：
 
 - 每个系统只写一次 MCP Server 封装。
 - 每个客户端只实现一次 MCP Client。
-- 不需要为“OpenCode 接 ERP”“Claude Code 接 ERP”“千问接 ERP”分别写适配。
+- 不需要为“OpenCode 接 ERP”“Claude Code 接 ERP”“deepseek接 ERP”分别写适配。
 - 凭证、schema、错误处理可以留在 Server 侧。
 
 **但局部治理不一定成立：**
@@ -155,7 +155,7 @@ v2 的关键点：
 - Agent 开发者：在 Host 内实现一次 MCP Client 能力。
 - Agent 用户：只做配置，填入地址、完成认证。
 
-不需要 ERP Owner 为 OpenCode、Claude Code、千问分别写 Client 适配。复用成立的是 **Server 实现本身**；每个 Host 侧的 Client 是它们自带的，配置和认证由使用方按标准填写。
+不需要 ERP Owner 为 OpenCode、Claude Code、deepseek分别写 Client 适配。复用成立的是 **Server 实现本身**；每个 Host 侧的 Client 是它们自带的，配置和认证由使用方按标准填写。
 
 但要注意三个限定：
 
